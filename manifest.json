@@ -1,1 +1,1 @@
-{"name": "FinanzPilot", "short_name": "FinanzPilot", "start_url": "./index.html", "display": "standalone", "background_color": "#101923", "theme_color": "#00a86b", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}
+{"name":"FinanzPilot","short_name":"FinanzPilot","id":"./","start_url":"./","scope":"./","display":"standalone","lang":"de","background_color":"#F4F5F7","theme_color":"#0E7C86","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
