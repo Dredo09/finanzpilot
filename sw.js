@@ -1,6 +1,6 @@
 // FinanzPilot Service Worker v2: erst Netzwerk, dann Cache.
 // So kommen Updates von GitHub sofort an, offline läuft die App trotzdem.
-const CACHE='finanzpilot-v2';
+const CACHE='finanzpilot-v3';
 const FILES=['./','./index.html','./manifest.json','./icon.svg'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)))});
 self.addEventListener('activate',e=>e.waitUntil(
