@@ -1,2 +1,7 @@
-FinanzPilot – neutrale Version
-Alle Startwerte sind null. Unter Daten eigene Werte speichern, unter Plan Fixkosten und Budgets eintragen, unter Ziele Sparziele anlegen. Alle Dateien in ein GitHub-Repository hochladen und Pages aktivieren. Daten bleiben im jeweiligen Browser. JSON-Backups privat aufbewahren, niemals ins Repository hochladen. Prognose ist ein separates Szenario; einmalige Ausgaben und Sparziele sind nicht automatisch enthalten. Keine automatische Synchronisierung.
+FinanzPilot v1.1
+
+Update: index.html und sw.js im GitHub Repository ersetzen (manifest.json und icon.svg bleiben gleich). Vorher in der alten App ein JSON Backup exportieren. Nach dem Hochladen die App einmal komplett schließen und neu öffnen, ab dann kommen Updates automatisch an.
+
+Die Daten bleiben im selben Browserspeicher wie bei v1 und werden beim ersten Start automatisch ergänzt (Tagesgeld, jährliche Kosten, Prognoseposten). Alte Backups lassen sich weiter einspielen.
+
+Keine Bankanbindung. Daten sind je Browser und Gerät getrennt. Backups privat aufbewahren, nie ins öffentliche Repository hochladen.
